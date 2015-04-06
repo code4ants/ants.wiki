@@ -53,7 +53,7 @@ One or more ants of the same team can be in the same cell with one or more ants 
 
 When ants of different teams reach the same cell, the game will calculate the damage inflicted by each ant on all the other ants of different teams. Ants of the same team do not cause damage to each other (friendly fire).
 
-Consider the following notation: *A<player_index>_<hp>*
+Consider the following notation: *A{player_index}_{hp}*
 
 **Case 1: A1_20 vs A2_30**
 The game distributes the 20HP from A1 to A2, and the 30HP of A2 to A1. A1 remains with -10HP so it is dead, A2 remains with 10HP and survives. The player #2 receive 20 points in score (this increment is always equal to the HPs lost by all the ants involved in an attack, considering only the ants that survived).
